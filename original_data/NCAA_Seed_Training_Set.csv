@@ -18,7 +18,7 @@ RecordID,Season,Team,Conference,Overall Seed,Bid Type,NET Rank,PrevNET,AvgOppNET
 2020-21-FIU,2020-21,FIU,CUSA,,,295,295,195,193,17-May,15-Feb,2-Mar,9-Feb,250,317,0-0,0-2,8-Feb,7-Mar
 2020-21-NewOrleans,2020-21,New Orleans,Southland,,,293,293,341,257,15-Sep,8-Sep,0-7,10-Feb,320,189,0-1,0-0,0-6,8-Sep
 2020-21-Duquesne,2020-21,Duquesne,Atlantic 10,,,131,132,111,141,9-Sep,8-Aug,1-Jan,5-Feb,110,212,0-4,2-Feb,1-Mar,2-Apr
-2020-21-Penn,2020-21,Penn,Ivy League,,,,,,,0-0,0-0,0-0,0-0,,,0-0,0-0,0-0,0-0
+
 2020-21-Pacific,2020-21,Pacific,WCC,,,132,131,91,126,9-Aug,8-Jun,1-Feb,6-Feb,72,210,0-5,0-3,1-Apr,Apr-00
 2020-21-SaintJoseph's,2020-21,Saint Joseph's,Atlantic 10,,,221,221,59,101,15-May,10-Apr,5-Jan,9-Jan,67,13,5-Jan,0-7,3-Jan,Mar-00
 2020-21-ArkansasSt.,2020-21,Arkansas St.,Sun Belt,,,241,241,252,216,13-Aug,9-Aug,0-4,9-Jan,274,88,0-1,0-2,4-Jan,6-Jul
@@ -36,7 +36,6 @@ RecordID,Season,Team,Conference,Overall Seed,Bid Type,NET Rank,PrevNET,AvgOppNET
 2020-21-Vanderbilt,2020-21,Vanderbilt,SEC,,,102,102,51,96,16-Sep,14-Apr,2-May,8-Feb,40,230,0-10,5-Mar,1-Feb,Apr-00
 2020-21-Rutgers,2020-21,Rutgers,Big Ten,40,AL,38,38,5,65,15-11,11-Nov,Apr-00,6-Apr,10,256,9-Apr,2-Jun,Mar-00,Feb-00
 2020-21-BYU,2020-21,BYU,WCC,23,AL,20,20,75,112,19-6,4-Nov,2-Aug,2-Jul,53,65,4-Mar,2-May,Jun-00,May-00
-2020-21-UMES,2020-21,UMES,MEAC,,,,,,,0-0,0-0,0-0,0-0,,,0-0,0-0,0-0,0-0
 2020-21-Buffalo,2020-21,Buffalo,MAC,,,79,80,160,171,15-8,14-6,2-Jan,3-May,182,113,0-1,3-Jan,4-Jun,Aug-00
 2020-21-Furman,2020-21,Furman,SoCon,,,75,75,140,160,13-9,6-Oct,3-Mar,7-May,145,96,0-2,4-Jan,3-Jul,May-00
 2020-21-SanJoseSt.,2020-21,San Jose St.,Mountain West,,,332,332,119,150,16-Mar,14-Mar,0-2,0-8,85,133,0-7,0-2,0-3,4-Mar
@@ -76,7 +75,6 @@ RecordID,Season,Team,Conference,Overall Seed,Bid Type,NET Rank,PrevNET,AvgOppNET
 2020-21-UTRGV,2020-21,UTRGV,WAC,,,289,289,285,222,10-May,6-Feb,4-Mar,5-Jan,266,215,0-1,0-0,0-6,3-May
 2020-21-OleMiss,2020-21,Ole Miss,SEC,,,53,53,75,112,16-11,9-Nov,2-May,6-May,74,273,5-Mar,4-Apr,2-Apr,May-00
 2020-21-JacksonSt.,2020-21,Jackson St.,SWAC,,,256,256,342,265,6-Dec,1-Dec,0-5,5-May,290,75,0-1,0-2,0-2,1-Dec
-2020-21-Dartmouth,2020-21,Dartmouth,Ivy League,,,,,,,0-0,0-0,0-0,0-0,,,0-0,0-0,0-0,0-0
 2020-21-Creighton,2020-21,Creighton,Big East,17,AL,26,25,52,97,20-8,16-7,1-Apr,4-Jul,68,186,3-Jul,3-May,2-Apr,Apr-00
 2020-21-NorfolkSt.,2020-21,Norfolk St.,MEAC,67,AQ,170,169,308,233,14-7,4-Oct,3-Apr,3-Jun,318,235,0-0,1-Jan,1-Apr,5-Sep
 2020-21-Cincinnati,2020-21,Cincinnati,The American,,,124,115,69,107,11-Dec,7-Oct,4-Feb,5-May,80,82,4-Jan,4-Apr,2-Apr,1-Mar
@@ -105,7 +103,6 @@ RecordID,Season,Team,Conference,Overall Seed,Bid Type,NET Rank,PrevNET,AvgOppNET
 2020-21-SouthernUtah,2020-21,Southern Utah,Big Sky,,,129,129,304,232,15-4,13-3,1-Feb,3-May,299,242,0-0,3-Jan,Feb-00,1-Dec
 2020-21-Miami(FL),2020-21,Miami (FL),ACC,,,149,149,59,101,17-Oct,16-Jun,1-Apr,8-Jan,52,264,7-Mar,5-Mar,0-4,1-Apr
 2020-21-Merrimack,2020-21,Merrimack,NEC,,,224,223,270,219,9-Sep,9-Sep,0-0,6-Mar,317,,0-0,0-1,6-Jan,2-Aug
-2020-21-Harvard,2020-21,Harvard,Ivy League,,,,,,,0-0,0-0,0-0,0-0,,,0-0,0-0,0-0,0-0
 2020-21-Campbell,2020-21,Campbell,Big South,,,202,202,303,231,15-10,13-7,3-Feb,7-Jun,243,255,0-4,0-0,2-Feb,13-4
 2020-21-BallSt.,2020-21,Ball St.,MAC,,,172,172,146,164,13-Oct,10-Aug,3-Feb,8-Mar,137,118,0-2,5-Jan,6-Feb,Jul-00
 2020-21-Maine,2020-21,Maine,America East,,,308,308,197,194,7-Feb,6-Feb,0-1,6-Jan,220,254,0-0,0-2,0-3,2-Feb
@@ -243,7 +240,6 @@ RecordID,Season,Team,Conference,Overall Seed,Bid Type,NET Rank,PrevNET,AvgOppNET
 2020-21-SouthFla.,2020-21,South Fla.,The American,,,205,205,84,117,13-Aug,11-May,2-Mar,4-Mar,94,206,0-5,4-Jan,2-May,2-Feb
 2020-21-GeorgiaSt.,2020-21,Georgia St.,Sun Belt,,,128,128,200,195,14-6,5-Oct,1-Apr,4-May,244,148,Jan-00,0-1,3-Jul,2-Jun
 2020-21-Clemson,2020-21,Clemson,ACC,27,AL,41,41,23,79,16-7,7-Oct,Jun-00,5-Feb,32,37,6-Mar,Jul-00,1-May,Jan-00
-2020-21-Columbia,2020-21,Columbia,Ivy League,,,,,,,0-0,0-0,0-0,0-0,,,0-0,0-0,0-0,0-0
 2020-21-OldDominion,2020-21,Old Dominion,CUSA,,,133,133,150,165,14-8,6-Nov,2-Mar,6-Jun,141,80,0-2,3-Feb,2-May,1-Jul
 2020-21-Oakland,2020-21,Oakland,Horizon,,,247,247,181,182,18-Dec,11-Dec,0-7,11-Jun,155,8,0-5,2-Jan,5-Mar,6-Aug
 2020-21-Binghamton,2020-21,Binghamton,America East,,,298,298,212,199,14-Apr,11-Apr,0-3,5-Mar,296,313,0-0,0-0,7-Jan,7-Mar

@@ -1,20 +1,13 @@
-### Initial Issues
+## Current Progress:
+
+Did some small data adds, not even anything advanced, used a simple GradBoostRegressor, truly as bare bones simple as it gets. 2.06774 RMSE on first try with simplest set up possible. This could be free.
+
+The pipeline is use classifier to guess which teams make tourney, then predict on mad-tourney-teams what their overall seed might be. 
+
+## Issues:
+
+They pick a random subset of tourney teams for each season, so the model is forced to guess off raw stats what seed a team is. This is really hard because it somehow has to differentiate between an overall seed of 1 and 2, even though those are essentially the same thing (both 1 seeds in the tournament). Could add complete set of tourney teams (excluding those in test) so that the model can learn more of what makes each seed. 
+
+Also, BartTorvik has great stats that would probably help. Should probably try revamping our dataset.
+
 -xander
-
-1. Data Cleaning: For Q1-4, RoadWL etc, their data values got miscontrued. 
-
-    **KEY:** May-00 -> 5-0, 1-Jul -> 1-7
-2. Deciding encodings for categorical features
-    - `Bid Type`
-    - `Conference`
-    - Possibly `Team Name`
-
-3. Need encodings for records as well. Conversion to winning percentage is not good enough, because scale matters. A team who went 3-6 (33%) in Quad 1 is likely higher valued than a team that went 1-0 (100%), because having 3 wins against top teams matters more than 1.
-    
-
-### Potential Strategies
--xander
-
-1. Rank all teams based on some sort of model/ensemble/formula based method, assign seeds as the list goes down. 
-2. Group teams into potential seeds based on clustering method (4 teams per seed)
-3. Make some sort of model that gives confidence values for each seed per team. For each seed, Top 4 teams with highest confidence values get chosen and removed from pool. 
