@@ -1,0 +1,885 @@
+team,auto_bid,seed,year
+Auburn,0,1,2025
+Duke,1,2,2025
+Houston,1,3,2025
+Florida,1,4,2025
+Tennessee,0,5,2025
+Alabama,0,6,2025
+Michigan St.,0,7,2025
+St. John's (NY),1,8,2025
+Texas Tech,0,9,2025
+Iowa St.,0,10,2025
+Kentucky,0,11,2025
+Wisconsin,0,12,2025
+Texas A&M,0,13,2025
+Purdue,0,14,2025
+Maryland,0,15,2025
+Arizona,0,16,2025
+Michigan,1,17,2025
+Clemson,0,18,2025
+Oregon,0,19,2025
+Memphis,1,20,2025
+BYU,0,21,2025
+Illinois,0,22,2025
+Missouri,0,23,2025
+Ole Miss,0,24,2025
+UCLA,0,25,2025
+Marquette,0,26,2025
+Saint Mary's (CA),1,27,2025
+Kansas,0,28,2025
+Louisville,0,29,2025
+Gonzaga,1,30,2025
+UConn,0,31,2025
+Mississippi St.,0,32,2025
+Creighton,0,33,2025
+Georgia,0,34,2025
+Baylor,0,35,2025
+Oklahoma,0,36,2025
+Arkansas,0,37,2025
+New Mexico,1,38,2025
+Vanderbilt,0,39,2025
+Utah St.,0,40,2025
+Texas,0,41,2025
+Xavier,0,42,2025
+San Diego St.,0,43,2025
+Drake,1,44,2025
+VCU,1,45,2025
+North Carolina,0,46,2025
+UC San Diego,1,47,2025
+Colorado St.,1,48,2025
+McNeese,1,49,2025
+Liberty,1,50,2025
+Yale,1,51,2025
+High Point,1,52,2025
+Akron,1,53,2025
+Grand Canyon,1,54,2025
+Lipscomb,1,55,2025
+Troy,1,56,2025
+UNCW,1,57,2025
+Montana,1,58,2025
+Robert Morris,1,59,2025
+Wofford,1,60,2025
+Omaha,1,61,2025
+Bryant,1,62,2025
+Norfolk St.,1,63,2025
+SIUE,1,64,2025
+American,1,65,2025
+Mount St. Mary's,1,66,2025
+Alabama St.,1,67,2025
+Saint Francis,1,68,2025
+Connecticut,1,1,2024
+Houston,1,2,2024
+Purdue,0,3,2024
+North Carolina,1,4,2024
+Tennessee,0,5,2024
+Arizona,0,6,2024
+Marquette,0,7,2024
+Iowa St.,1,8,2024
+Baylor,0,9,2024
+Creighton,0,10,2024
+Kentucky,0,11,2024
+Illinois,1,12,2024
+Duke,0,13,2024
+Kansas,0,14,2024
+Auburn,1,15,2024
+Alabama,0,16,2024
+BYU,0,17,2024
+San Diego St.,0,18,2024
+Wisconsin,0,19,2024
+Saint Mary's (CA),1,20,2024
+Gonzaga,0,21,2024
+Clemson,0,22,2024
+Texas Tech,0,23,2024
+South Carolina,0,24,2024
+Florida,0,25,2024
+Washington St.,0,26,2024
+Texas,0,27,2024
+Dayton,0,28,2024
+Nebraska,0,29,2024
+Utah St.,0,30,2024
+Florida Atlantic,0,31,2024
+Mississippi St.,0,32,2024
+Michigan St.,0,33,2024
+Texas A&M,0,34,2024
+TCU,0,35,2024
+Northwestern,0,36,2024
+Nevada,0,37,2024
+Boise St.,0,38,2024
+Colorado,0,39,2024
+Drake,1,40,2024
+Virginia,0,41,2024
+New Mexico,1,42,2024
+Oregon,1,43,2024
+Colorado St.,0,44,2024
+N.C. St.,1,45,2024
+Duquesne,1,46,2024
+Grand Canyon,1,47,2024
+James Madison,1,48,2024
+McNeese,1,49,2024
+UAB,1,50,2024
+Vermont,1,51,2024
+Yale,1,52,2024
+Samford,1,53,2024
+Charleston,1,54,2024
+Oakland,1,55,2024
+Akron,1,56,2024
+Morehead St.,1,57,2024
+Colgate,1,58,2024
+Long Beach St.,1,59,2024
+Western Kentucky,1,60,2024
+South Dakota St.,1,61,2024
+Saint Peter's,1,62,2024
+Longwood,1,63,2024
+Stetson,1,64,2024
+Montana St.,1,65,2024
+Grambling St.,1,66,2024
+Howard,1,67,2024
+Wagner,1,68,2024
+Alabama,1,1,2023
+Houston,0,2,2023
+Kansas,0,3,2023
+Purdue,1,4,2023
+UCLA,0,5,2023
+Texas,1,6,2023
+Arizona,1,7,2023
+Marquette,1,8,2023
+Baylor,0,9,2023
+Gonzaga,1,10,2023
+Kansas St.,0,11,2023
+Xavier,0,12,2023
+UConn,0,13,2023
+Tennessee,0,14,2023
+Indiana,0,15,2023
+Virginia,0,16,2023
+San Diego St.,1,17,2023
+Duke,1,18,2023
+Saint Mary's (CA),0,19,2023
+Miami (FL),0,20,2023
+Iowa St.,0,21,2023
+Creighton,0,22,2023
+Kentucky,0,23,2023
+TCU,0,24,2023
+Texas A&M,0,25,2023
+Michigan St.,0,26,2023
+Missouri,0,27,2023
+Northwestern,0,28,2023
+Memphis,1,29,2023
+Arkansas,0,30,2023
+Maryland,0,31,2023
+Iowa,0,32,2023
+Fla. Atlantic,1,33,2023
+West Virginia,0,34,2023
+Auburn,0,35,2023
+Illinois,0,36,2023
+Boise St.,0,37,2023
+Penn St.,0,38,2023
+Southern California,0,39,2023
+Utah St.,0,40,2023
+NC State,0,41,2023
+Providence,0,42,2023
+Mississippi St.,0,43,2023
+Pittsburgh,0,44,2023
+Arizona St.,0,45,2023
+Nevada,0,46,2023
+Col. of Charleston,1,47,2023
+Oral Roberts,1,48,2023
+Drake,1,49,2023
+VCU,1,50,2023
+Kent St.,1,51,2023
+Iona,1,52,2023
+Furman,1,53,2023
+Louisiana,1,54,2023
+Kennesaw St.,1,55,2023
+UC Santa Barbara,1,56,2023
+Grand Canyon,1,57,2023
+Montana St.,1,58,2023
+Vermont,1,59,2023
+Colgate,1,60,2023
+Princeton,1,61,2023
+UNC Asheville,1,62,2023
+Northern Ky.,1,63,2023
+Howard,1,64,2023
+A&M-Corpus Christi,1,65,2023
+Texas Southern,1,66,2023
+Southeast Mo. St.,1,67,2023
+FDU,1,68,2023
+Gonzaga,1,1,2022
+Arizona,1,2,2022
+Kansas,1,3,2022
+Baylor,0,4,2022
+Auburn,0,5,2022
+Kentucky,0,6,2022
+Villanova,1,7,2022
+Duke,0,8,2022
+Wisconsin,0,9,2022
+Tennessee,1,10,2022
+Purdue,0,11,2022
+Texas Tech,0,12,2022
+UCLA,0,13,2022
+Illinois,0,14,2022
+Providence,0,15,2022
+Arkansas,0,16,2022
+UConn,0,17,2022
+Houston,1,18,2022
+Saint Mary's,0,19,2022
+Iowa,1,20,2022
+Alabama,0,21,2022
+LSU,0,22,2022
+Texas,0,23,2022
+Colorado State,0,24,2022
+USC,0,25,2022
+Murray State,0,26,2022
+Michigan State,0,27,2022
+Ohio State,0,28,2022
+Boise State,1,29,2022
+North Carolina,0,30,2022
+San Diego State,0,31,2022
+Seton Hall,0,32,2022
+Creighton,0,33,2022
+TCU,0,34,2022
+Marquette,0,35,2022
+Memphis,0,36,2022
+San Francisco,0,37,2022
+Miami,0,38,2022
+Loyola Chicago,1,39,2022
+Davidson,0,40,2022
+Iowa State,0,41,2022
+Michigan,0,42,2022
+Wyoming,0,43,2022
+Rutgers,0,44,2022
+Indiana,0,45,2022
+Virginia Tech,1,46,2022
+Notre Dame,0,47,2022
+UAB,1,48,2022
+Richmond,1,49,2022
+New Mexico State,1,50,2022
+Chattanooga,1,51,2022
+South Dakota State,1,52,2022
+Vermont,1,53,2022
+Akron,1,54,2022
+Longwood,1,55,2022
+Yale,1,56,2022
+Colgate,1,57,2022
+Montana State,1,58,2022
+Delaware,1,59,2022
+Saint Peter's,1,60,2022
+Jacksonville State,1,61,2022
+Cal State Fullerton,1,62,2022
+Georgia State,1,63,2022
+Norfolk State,1,64,2022
+Wright State,1,65,2022
+Bryant,1,66,2022
+Texas Southern,1,67,2022
+Texas A&M-Corpus Christi,1,68,2022
+Gonzaga,1,1,2021
+Baylor,0,2,2021
+Illinois,1,3,2021
+Michigan,0,4,2021
+Alabama,1,5,2021
+Ohio State,0,6,2021
+Iowa,0,7,2021
+Houston,1,8,2021
+Arkansas,0,9,2021
+West Virginia,0,10,2021
+Texas,1,11,2021
+Kansas,0,12,2021
+Florida State,0,13,2021
+Purdue,0,14,2021
+Oklahoma State,0,15,2021
+Virginia,0,16,2021
+Creighton,0,17,2021
+Villanova,0,18,2021
+Tennessee,0,19,2021
+Colorado,0,20,2021
+USC,0,21,2021
+Texas Tech,0,22,2021
+BYU,0,23,2021
+San Diego State,1,24,2021
+Oregon,0,25,2021
+UConn,0,26,2021
+Clemson,0,27,2021
+Florida,0,28,2021
+LSU,0,29,2021
+Loyola Chicago,1,30,2021
+North Carolina,0,31,2021
+Oklahoma,0,32,2021
+Missouri,0,33,2021
+Georgia Tech,1,34,2021
+Wisconsin,0,35,2021
+Maryland,0,36,2021
+St. Bonaventure,1,37,2021
+Virginia Tech,0,38,2021
+VCU,0,39,2021
+Rutgers,0,40,2021
+Syracuse,0,41,2021
+Utah State,0,42,2021
+Michigan State,0,43,2021
+UCLA,0,44,2021
+Wichita State,0,45,2021
+Oregon State,1,46,2021
+Georgetown,1,47,2021
+Drake,0,48,2021
+Winthrop,1,49,2021
+UC Santa Barbara,1,50,2021
+Ohio,1,51,2021
+North Texas,1,52,2021
+Liberty,1,53,2021
+UNC Greensboro,1,54,2021
+Abilene Christian,1,55,2021
+Morehead State,1,56,2021
+Colgate,1,57,2021
+Eastern Washington,1,58,2021
+Grand Canyon,1,59,2021
+Cleveland State,1,60,2021
+Oral Roberts,1,61,2021
+Iona,1,62,2021
+Drexel,1,63,2021
+Hartford,1,64,2021
+Mount St. Mary's,1,65,2021
+Texas Southern,1,66,2021
+Norfolk State,1,67,2021
+Appalachian State,1,68,2021
+Duke,1,1,2019
+Virginia,0,2,2019
+North Carolina,0,3,2019
+Gonzaga,1,4,2019
+Tennessee,0,5,2019
+Michigan State,1,6,2019
+Kentucky,0,7,2019
+Michigan,0,8,2019
+Houston,0,9,2019
+Texas Tech,0,10,2019
+LSU,0,11,2019
+Purdue,0,12,2019
+Kansas,0,13,2019
+Florida State,0,14,2019
+Kansas State,0,15,2019
+Virginia Tech,0,16,2019
+Marquette,0,17,2019
+Auburn,1,18,2019
+Wisconsin,0,19,2019
+Mississippi State,0,20,2019
+Villanova,1,21,2019
+Maryland,0,22,2019
+Buffalo,1,23,2019
+Iowa State,1,24,2019
+Louisville,0,25,2019
+Nevada,0,26,2019
+Cincinnati,1,27,2019
+Wofford,1,28,2019
+VCU,0,29,2019
+Syracuse,0,30,2019
+Ole Miss,0,31,2019
+Utah State,1,32,2019
+Washington,0,33,2019
+UCF,0,34,2019
+Baylor,0,35,2019
+Oklahoma,0,36,2019
+Iowa,0,37,2019
+Seton Hall,0,38,2019
+Minnesota,0,39,2019
+Florida,0,40,2019
+Ohio State,0,41,2019
+Belmont,0,42,2019
+Temple,0,43,2019
+Saint Mary's (CA),1,44,2019
+Arizona State,0,45,2019
+Murray State,1,46,2019
+St. John's (NY),0,47,2019
+Oregon,1,48,2019
+New Mexico State,1,49,2019
+Liberty,1,50,2019
+UC Irvine,1,51,2019
+Vermont,1,52,2019
+Saint Louis,1,53,2019
+Northeastern,1,54,2019
+Yale,1,55,2019
+Old Dominion,1,56,2019
+Georgia State,1,57,2019
+Northern Kentucky,1,58,2019
+Montana,1,59,2019
+Colgate,1,60,2019
+Bradley,1,61,2019
+Abilene Christian,1,62,2019
+Gardner-Webb,1,63,2019
+Iona,1,64,2019
+Prairie View,1,65,2019
+FDU,1,66,2019
+North Dakota State,1,67,2019
+N.C. Central,1,68,2019
+Virginia,1,1,2018
+Villanova,1,2,2018
+Kansas,1,3,2018
+Xavier,0,4,2018
+North Carolina,0,5,2018
+Duke,0,6,2018
+Purdue,0,7,2018
+Cincinnati,1,8,2018
+Michigan State,0,9,2018
+Tennessee,0,10,2018
+Michigan,1,11,2018
+Texas Tech,0,12,2018
+Auburn,0,13,2018
+Wichita State,0,14,2018
+Gonzaga,1,15,2018
+Arizona,1,16,2018
+Kentucky,1,17,2018
+West Virginia,0,18,2018
+Clemson,0,19,2018
+Ohio State,0,20,2018
+Florida,0,21,2018
+Miami (FL),0,22,2018
+Houston,0,23,2018
+TCU,0,24,2018
+Texas A&M,0,25,2018
+Arkansas,0,26,2018
+Nevada,0,27,2018
+Rhode Island,0,28,2018
+Seton Hall,0,29,2018
+Creighton,0,30,2018
+Virginia Tech,0,31,2018
+Missouri,0,32,2018
+Butler,0,33,2018
+Kansas State,0,34,2018
+Providence,0,35,2018
+Alabama,0,36,2018
+NC State,0,37,2018
+Florida State,0,38,2018
+Texas,0,39,2018
+Oklahoma,0,40,2018
+UCLA,0,41,2018
+St. Bonaventure,0,42,2018
+Arizona State,0,43,2018
+Syracuse,0,44,2018
+San Diego State,1,45,2018
+Loyola Chicago,1,46,2018
+New Mexico State,1,47,2018
+Davidson,1,48,2018
+South Dakota State,1,49,2018
+Murray State,1,50,2018
+Buffalo,1,51,2018
+UNC Greensboro,1,52,2018
+Charleston,1,53,2018
+Marshall,1,54,2018
+Bucknell,1,55,2018
+Montana,1,56,2018
+Wright State,1,57,2018
+Stephen F. Austin,1,58,2018
+Lipscomb,1,59,2018
+Georgia State,1,60,2018
+Cal State Fullerton,1,61,2018
+Iona,1,62,2018
+UMBC,1,63,2018
+Penn,1,64,2018
+Radford,1,65,2018
+LIU-Brooklyn,1,66,2018
+N.C. Central,1,67,2018
+Texas Southern,1,68,2018
+Villanova,1,1,2017
+Kansas,0,2,2017
+North Carolina,0,3,2017
+Gonzaga,1,4,2017
+Kentucky,1,5,2017
+Arizona,1,6,2017
+Duke,1,7,2017
+Louisville,0,8,2017
+Oregon,0,9,2017
+Florida State,0,10,2017
+UCLA,0,11,2017
+Baylor,0,12,2017
+Butler,0,13,2017
+Florida,0,14,2017
+West Virginia,0,15,2017
+Purdue,0,16,2017
+Virginia,0,17,2017
+Minnesota,0,18,2017
+Notre Dame,0,19,2017
+Iowa State,1,20,2017
+SMU,1,21,2017
+Cincinnati,0,22,2017
+Maryland,0,23,2017
+Creighton,0,24,2017
+St. Mary's (CA),0,25,2017
+South Carolina,0,26,2017
+Michigan,1,27,2017
+Dayton,0,28,2017
+Wisconsin,0,29,2017
+Miami (FL),0,30,2017
+Arkansas,0,31,2017
+Northwestern,0,32,2017
+Vanderbilt,0,33,2017
+Seton Hall,0,34,2017
+Michigan State,0,35,2017
+Virginia Tech,0,36,2017
+Oklahoma State,0,37,2017
+Wichita State,1,38,2017
+Marquette,0,39,2017
+VCU,0,40,2017
+Xavier,0,41,2017
+Providence,0,42,2017
+Wake Forest,0,43,2017
+Rhode Island,1,44,2017
+Southern California,0,45,2017
+Kansas State,0,46,2017
+Nevada,1,47,2017
+Middle Tennessee,1,48,2017
+UNCW,1,49,2017
+Princeton,1,50,2017
+Bucknell,1,51,2017
+ETSU,1,52,2017
+Vermont,1,53,2017
+Winthrop,1,54,2017
+New Mexico State,1,55,2017
+FGCU,1,56,2017
+Kent State,1,57,2017
+Iona,1,58,2017
+Northern Kentucky,1,59,2017
+Troy,1,60,2017
+Jacksonville State,1,61,2017
+North Dakota,1,62,2017
+Texas Southern,1,63,2017
+South Dakota State,1,64,2017
+UC Davis,1,65,2017
+N.C. Central,1,66,2017
+New Orleans,1,67,2017
+Mt. St. Mary's,1,68,2017
+Kansas,1,1,2016
+North Carolina,1,2,2016
+Virginia,0,3,2016
+Oregon,1,4,2016
+Michigan State,1,5,2016
+Oklahoma,0,6,2016
+Villanova,0,7,2016
+Xavier,0,8,2016
+West Virginia,0,9,2016
+Miami,0,10,2016
+Utah,0,11,2016
+Texas A&M,0,12,2016
+Duke,0,13,2016
+California,0,14,2016
+Kentucky,1,15,2016
+Iowa State,0,16,2016
+Indiana,0,17,2016
+Purdue,0,18,2016
+Maryland,0,19,2016
+Baylor,0,20,2016
+Texas,0,21,2016
+Notre Dame,0,22,2016
+Arizona,0,23,2016
+Seton Hall,1,24,2016
+Wisconsin,0,25,2016
+Dayton,0,26,2016
+Iowa,0,27,2016
+Oregon State,0,28,2016
+Texas Tech,0,29,2016
+Colorado,0,30,2016
+USC,0,31,2016
+Saint Joseph's,1,32,2016
+Providence,0,33,2016
+Butler,0,34,2016
+Cincinnati,0,35,2016
+UConn,1,36,2016
+Pittsburgh,0,37,2016
+Temple,0,38,2016
+Syracuse,0,39,2016
+VCU,0,40,2016
+Vanderbilt,0,41,2016
+Michigan,0,42,2016
+Wichita State,0,43,2016
+Gonzaga,1,44,2016
+Tulsa,0,45,2016
+Northern Iowa,1,46,2016
+Chattanooga,1,47,2016
+Little Rock,1,48,2016
+Yale,1,49,2016
+South Dakota State,1,50,2016
+UNC Wilmington,1,51,2016
+Hawaii,1,52,2016
+Stony Brook,1,53,2016
+Iona,1,54,2016
+Green Bay,1,55,2016
+Buffalo,1,56,2016
+Fresno State,1,57,2016
+Stephen F. Austin,1,58,2016
+Middle Tennessee,1,59,2016
+CSU Bakersfield,1,60,2016
+UNC Asheville,1,61,2016
+Weber State,1,62,2016
+Austin Peay,1,63,2016
+Hampton,1,64,2016
+FGCU,1,65,2016
+Fairleigh Dickinson,1,66,2016
+Southern,1,67,2016
+Holy Cross,1,68,2016
+Kentucky,1,1,2015
+Villanova,1,2,2015
+Duke,0,3,2015
+Wisconsin,1,4,2015
+Virginia,0,5,2015
+Arizona,1,6,2015
+Gonzaga,1,7,2015
+Kansas,0,8,2015
+Iowa State,1,9,2015
+Baylor,0,10,2015
+Oklahoma,0,11,2015
+Notre Dame,1,12,2015
+North Carolina,0,13,2015
+Maryland,0,14,2015
+Louisville,0,15,2015
+Georgetown,0,16,2015
+Utah,0,17,2015
+Arkansas,0,18,2015
+West Virginia,0,19,2015
+Northern Iowa,1,20,2015
+SMU,1,21,2015
+Providence,0,22,2015
+Butler,0,23,2015
+Xavier,0,24,2015
+Michigan State,0,25,2015
+Wichita State,0,26,2015
+Iowa,0,27,2015
+VCU,1,28,2015
+Cincinnati,0,29,2015
+Oregon,0,30,2015
+NC State,0,31,2015
+San Diego State,0,32,2015
+St. John's,0,33,2015
+Oklahoma State,0,34,2015
+LSU,0,35,2015
+Purdue,0,36,2015
+Indiana,0,37,2015
+Davidson,0,38,2015
+Ohio State,0,39,2015
+Georgia,0,40,2015
+Texas,0,41,2015
+UCLA,0,42,2015
+Ole Miss,0,43,2015
+BYU,0,44,2015
+Boise State,0,45,2015
+Dayton,0,46,2015
+Wyoming,1,47,2015
+Buffalo,1,48,2015
+Wofford,1,49,2015
+Stephen F. Austin,1,50,2015
+Valparaiso,1,51,2015
+Harvard,1,52,2015
+Eastern Washington,1,53,2015
+UC Irvine,1,54,2015
+Georgia State,1,55,2015
+Northeastern,1,56,2015
+UAB,1,57,2015
+Albany,1,58,2015
+New Mexico State,1,59,2015
+Belmont,1,60,2015
+Texas Southern,1,61,2015
+North Dakota State,1,62,2015
+Lafayette,1,63,2015
+Coastal Carolina,1,64,2015
+North Florida,1,65,2015
+Robert Morris,1,66,2015
+Manhattan,1,67,2015
+Hampton,1,68,2015
+Florida,0,1,2014
+Arizona,0,2,2014
+Wichita St.,1,3,2014
+Virginia,1,4,2014
+Villanova,0,5,2014
+Michigan,0,6,2014
+Kansas,0,7,2014
+Wisconsin,0,8,2014
+Duke,0,9,2014
+Syracuse,0,10,2014
+Creighton,0,11,2014
+Iowa St.,1,12,2014
+Louisville,1,13,2014
+Michigan St.,1,14,2014
+UCLA,1,15,2014
+San Diego St.,0,16,2014
+Cincinnati,0,17,2014
+Saint Louis,0,18,2014
+VCU,0,19,2014
+Oklahoma,0,20,2014
+North Carolina,0,21,2014
+Ohio St.,0,22,2014
+Massachusetts,0,23,2014
+Baylor,0,24,2014
+Texas,0,25,2014
+UConn,0,26,2014
+Oregon,0,27,2014
+New Mexico,1,28,2014
+Kentucky,0,29,2014
+Gonzaga,1,30,2014
+Memphis,0,31,2014
+Colorado,0,32,2014
+Kansas St.,0,33,2014
+George Washington,0,34,2014
+Oklahoma St.,0,35,2014
+Pittsburgh,0,36,2014
+Stanford,0,37,2014
+Saint Joseph's,1,38,2014
+BYU,0,39,2014
+Arizona St.,0,40,2014
+Dayton,0,41,2014
+Nebraska,0,42,2014
+Providence,1,43,2014
+Tennessee,0,44,2014
+Iowa,0,45,2014
+Xavier,0,46,2014
+North Carolina St.,0,47,2014
+North Dakota St.,1,48,2014
+Harvard,1,49,2014
+Stephen F. Austin,1,50,2014
+Manhattan,1,51,2014
+Tulsa,1,52,2014
+New Mexico St.,1,53,2014
+Delaware,1,54,2014
+Western Michigan,1,55,2014
+Mercer,1,56,2014
+Louisiana,1,57,2014
+N.C. Central,1,58,2014
+Eastern Kentucky,1,59,2014
+Milwaukee,1,60,2014
+Wofford,1,61,2014
+American,1,62,2014
+Coastal Carolina,1,63,2014
+Weber St.,1,64,2014
+Mt. St. Mary's,1,65,2014
+Albany,1,66,2014
+Texas Southern,1,67,2014
+Cal Poly,1,68,2014
+Louisville,1,1,2013
+Kansas,1,2,2013
+Indiana,0,3,2013
+Gonzaga,1,4,2013
+Miami (FL),1,5,2013
+Duke,0,6,2013
+Georgetown,0,7,2013
+Ohio St.,1,8,2013
+New Mexico,1,9,2013
+Florida,0,10,2013
+Michigan St.,0,11,2013
+Marquette,0,12,2013
+Michigan,0,13,2013
+Kansas St.,0,14,2013
+Saint Louis,1,15,2013
+Syracuse,0,16,2013
+Oklahoma St.,0,17,2013
+UNLV,0,18,2013
+Wisconsin,0,19,2013
+VCU,0,20,2013
+Arizona,0,21,2013
+Butler,0,22,2013
+Memphis,1,23,2013
+UCLA,0,24,2013
+Creighton,1,25,2013
+San Diego St.,0,26,2013
+Notre Dame,0,27,2013
+Illinois,0,28,2013
+North Carolina,0,29,2013
+Colorado St.,0,30,2013
+Pittsburgh,0,31,2013
+North Carolina St.,0,32,2013
+Missouri,0,33,2013
+Temple,0,34,2013
+Wichita St.,0,35,2013
+Colorado,0,36,2013
+Cincinnati,0,37,2013
+Villanova,0,38,2013
+Iowa St.,0,39,2013
+Oklahoma,0,40,2013
+Minnesota,0,41,2013
+California,0,42,2013
+Oregon,1,43,2013
+Belmont,1,44,2013
+Boise St.,0,45,2013
+St. Mary's (CA),0,46,2013
+Ole Miss,1,47,2013
+Bucknell,1,48,2013
+La Salle,0,49,2013
+Middle Tennessee,0,50,2013
+Akron,1,51,2013
+New Mexico St.,1,52,2013
+South Dakota St.,1,53,2013
+Montana,1,54,2013
+Davidson,1,55,2013
+Valparaiso,1,56,2013
+Northwestern St.,1,57,2013
+Harvard,1,58,2013
+FGCU,1,59,2013
+Pacific,1,60,2013
+Iona,1,61,2013
+Albany,1,62,2013
+Western Kentucky,1,63,2013
+Southern,1,64,2013
+LIU Brooklyn,1,65,2013
+James Madison,1,66,2013
+N.C. A&T,1,67,2013
+Liberty,1,68,2013
+Kentucky,0,1,2012
+Syracuse,0,2,2012
+North Carolina,0,3,2012
+Michigan St.,1,4,2012
+Kansas,0,5,2012
+Duke,0,6,2012
+Ohio St.,0,7,2012
+Missouri,1,8,2012
+Baylor,0,9,2012
+Marquette,0,10,2012
+Florida St.,1,11,2012
+Georgetown,0,12,2012
+Michigan,0,13,2012
+Wisconsin,0,14,2012
+Indiana,0,15,2012
+Louisville,1,16,2012
+Temple,0,17,2012
+Vanderbilt,1,18,2012
+Wichita St.,0,19,2012
+New Mexico,1,20,2012
+UNLV,0,21,2012
+Cincinnati,0,22,2012
+Murray St.,1,23,2012
+San Diego St.,0,24,2012
+Notre Dame,0,25,2012
+Saint Mary's (CA),1,26,2012
+Gonzaga,0,27,2012
+Florida,0,28,2012
+Creighton,1,29,2012
+Iowa St.,0,30,2012
+Memphis,1,31,2012
+Kansas St.,0,32,2012
+Alabama,0,33,2012
+UConn,0,34,2012
+Southern Miss,0,35,2012
+Saint Louis,0,36,2012
+Purdue,0,37,2012
+West Virginia,0,38,2012
+Virginia,0,39,2012
+Xavier,0,40,2012
+Colorado St.,0,41,2012
+NC State,0,42,2012
+Texas,0,43,2012
+Colorado,1,44,2012
+California,0,45,2012
+Harvard,1,46,2012
+South Florida,0,47,2012
+BYU,0,48,2012
+VCU,1,49,2012
+Iona,1,50,2012
+Long Beach St.,1,51,2012
+Ohio,1,52,2012
+Davidson,1,53,2012
+New Mexico St.,1,54,2012
+Montana,1,55,2012
+South Dakota St.,1,56,2012
+Belmont,1,57,2012
+St. Bonaventure,1,58,2012
+Loyola (MD),1,59,2012
+Lehigh,1,60,2012
+Detroit,1,61,2012
+Norfolk St.,1,62,2012
+LIU Brooklyn,1,63,2012
+UNC Asheville,1,64,2012
+Lamar,1,65,2012
+Vermont,1,66,2012
+Mississippi Valley St.,1,67,2012
+Western Kentucky,1,68,2012
